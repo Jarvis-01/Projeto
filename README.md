@@ -17,9 +17,9 @@ Pré-requisitos: Python 3, PostgreSQL e Git (comandos abaixo para Ubuntu).
 
 ```bash
 git clone https://github.com/Jarvis-01/Projeto.git
-cd Projeto
 python3 -m venv env
 source env/bin/activate
+cd Projeto
 pip install -r requirements.txt
 ```
 
