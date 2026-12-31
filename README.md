@@ -23,15 +23,23 @@ cd Projeto
 pip install -r requirements.txt
 ```
 
-### 2. Configure o PostgreSQL
+### 2. Instale e configure o PostgreSQL
 
 ```sql
+sudo apt update
+sudo apt upgrade -y
+sudo apt install postgresql postgresql-contrib -y
+sudo systemctl start postgresql
+sudo systemctl enable postgresql
+sudo -u postgres psql
+
 CREATE DATABASE bancotcc;
 CREATE USER django WITH PASSWORD 'sua_senha';
 ALTER ROLE django SET client_encoding TO 'utf8';
 ALTER ROLE django SET default_transaction_isolation TO 'read committed';
 ALTER ROLE django SET timezone TO 'America/Sao_Paulo';
 GRANT ALL PRIVILEGES ON DATABASE bancotcc TO django;
+\q
 ```
 
 Se alterar nome do banco, usuário ou senha, ajuste também o settings.py na pasta projetoSD.
