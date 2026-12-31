@@ -2,6 +2,24 @@
 
 Sistema web desenvolvido como Trabalho de Conclusão de Curso (TCC) em Sistemas de Informação pela UFVJM, para abertura e gestão de chamados técnicos a partir da leitura de QR Codes.
 
+## Telas do sistema
+
+### Tela inicial
+
+![Tela inicial](docs/images/01-tela-inicial.jpeg)
+
+### Histórico de falhas com filtro por período
+
+![Histórico de falhas](docs/images/02-historico-falhas.jpeg)
+
+### Lista de dispositivos
+
+![Lista de dispositivos](docs/images/03-lista-dispositivos.jpeg)
+
+### Detalhes do dispositivo com geração de QR Code
+
+![Detalhes do dispositivo](docs/images/04-detalhes-dispositivo.jpeg)
+
 ## Tecnologias
 
 - **Back-end:** Python e Django
